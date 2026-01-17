@@ -1,0 +1,81 @@
+match_id,player_id,opponent,tournament_id,points_scored,points_conceded,result,win_flag,point_difference,high_scoring_match,player_name,category,world_ranking,tournament_name,level
+3001,1,Akane Yamaguchi,101,21,18,Win,1,3,True,P V Sindhu,Women's Singles,18,India Open,BWF Super 750
+3002,1,Tai Tzu Ying,101,19,21,Loss,0,-2,False,P V Sindhu,Women's Singles,18,India Open,BWF Super 750
+3003,1,Chen Yu Fei,101,21,17,Win,1,4,True,P V Sindhu,Women's Singles,18,India Open,BWF Super 750
+3004,1,An Se Young,101,18,21,Loss,0,-3,False,P V Sindhu,Women's Singles,18,India Open,BWF Super 750
+3005,1,Busanan Ongbamrungphan,102,21,15,Win,1,6,True,P V Sindhu,Women's Singles,18,All England Open,BWF Super 1000
+3006,1,He Bing Jiao,102,21,19,Win,1,2,True,P V Sindhu,Women's Singles,18,All England Open,BWF Super 1000
+3007,1,Chen Yu Fei,102,19,21,Loss,0,-2,False,P V Sindhu,Women's Singles,18,All England Open,BWF Super 1000
+3008,1,An Se Young,102,21,18,Win,1,3,True,P V Sindhu,Women's Singles,18,All England Open,BWF Super 1000
+3009,1,Tai Tzu Ying,103,18,21,Loss,0,-3,False,P V Sindhu,Women's Singles,18,Malaysia Open,BWF Super 1000
+3010,1,Busanan Ongbamrungphan,103,21,16,Win,1,5,True,P V Sindhu,Women's Singles,18,Malaysia Open,BWF Super 1000
+3011,2,Jonatan Christie,101,21,19,Win,1,2,True,Lakshya Sen,Men's Singles,10,India Open,BWF Super 750
+3012,2,Anthony Ginting,101,18,21,Loss,0,-3,False,Lakshya Sen,Men's Singles,10,India Open,BWF Super 750
+3013,2,Kunlavut Vitidsarn,101,21,17,Win,1,4,True,Lakshya Sen,Men's Singles,10,India Open,BWF Super 750
+3014,2,Viktor Axelsen,101,16,21,Loss,0,-5,False,Lakshya Sen,Men's Singles,10,India Open,BWF Super 750
+3015,2,Lee Zii Jia,102,21,18,Win,1,3,True,Lakshya Sen,Men's Singles,10,All England Open,BWF Super 1000
+3016,2,Loh Kean Yew,102,19,21,Loss,0,-2,False,Lakshya Sen,Men's Singles,10,All England Open,BWF Super 1000
+3017,2,Ng Ka Long,102,21,16,Win,1,5,True,Lakshya Sen,Men's Singles,10,All England Open,BWF Super 1000
+3018,2,Kunlavut Vitidsarn,103,21,18,Win,1,3,True,Lakshya Sen,Men's Singles,10,Malaysia Open,BWF Super 1000
+3019,2,Jonatan Christie,103,18,21,Loss,0,-3,False,Lakshya Sen,Men's Singles,10,Malaysia Open,BWF Super 1000
+3020,2,Lee Zii Jia,104,21,17,Win,1,4,True,Lakshya Sen,Men's Singles,10,National Badminton Championship,National
+3021,3,Viktor Axelsen,101,17,21,Loss,0,-4,False,HS Prannoy,Men's Singles,20,India Open,BWF Super 750
+3022,3,Anders Antonsen,101,21,19,Win,1,2,True,HS Prannoy,Men's Singles,20,India Open,BWF Super 750
+3023,3,Lee Zii Jia,101,18,21,Loss,0,-3,False,HS Prannoy,Men's Singles,20,India Open,BWF Super 750
+3024,3,Ng Ka Long,102,21,17,Win,1,4,True,HS Prannoy,Men's Singles,20,All England Open,BWF Super 1000
+3025,3,Kunlavut Vitidsarn,102,19,21,Loss,0,-2,False,HS Prannoy,Men's Singles,20,All England Open,BWF Super 1000
+3026,3,Anthony Ginting,102,21,18,Win,1,3,True,HS Prannoy,Men's Singles,20,All England Open,BWF Super 1000
+3027,3,Jonatan Christie,103,18,21,Loss,0,-3,False,HS Prannoy,Men's Singles,20,Malaysia Open,BWF Super 1000
+3028,3,Anders Antonsen,103,21,19,Win,1,2,True,HS Prannoy,Men's Singles,20,Malaysia Open,BWF Super 1000
+3029,3,Ng Ka Long,104,21,18,Win,1,3,True,HS Prannoy,Men's Singles,20,National Badminton Championship,National
+3030,3,Lee Zii Jia,104,19,21,Loss,0,-2,False,HS Prannoy,Men's Singles,20,National Badminton Championship,National
+3031,4,Kento Momota,101,21,16,Win,1,5,True,Srikanth Kidambi,Men's Singles,34,India Open,BWF Super 750
+3032,4,Jonatan Christie,101,19,21,Loss,0,-2,False,Srikanth Kidambi,Men's Singles,34,India Open,BWF Super 750
+3033,4,Lee Zii Jia,101,18,21,Loss,0,-3,False,Srikanth Kidambi,Men's Singles,34,India Open,BWF Super 750
+3034,4,Ng Ka Long,102,21,19,Win,1,2,True,Srikanth Kidambi,Men's Singles,34,All England Open,BWF Super 1000
+3035,4,Loh Kean Yew,102,21,18,Win,1,3,True,Srikanth Kidambi,Men's Singles,34,All England Open,BWF Super 1000
+3036,4,Anthony Ginting,102,17,21,Loss,0,-4,False,Srikanth Kidambi,Men's Singles,34,All England Open,BWF Super 1000
+3037,4,Kunlavut Vitidsarn,103,21,19,Win,1,2,True,Srikanth Kidambi,Men's Singles,34,Malaysia Open,BWF Super 1000
+3038,4,Jonatan Christie,103,18,21,Loss,0,-3,False,Srikanth Kidambi,Men's Singles,34,Malaysia Open,BWF Super 1000
+3039,4,Lee Zii Jia,104,21,17,Win,1,4,True,Srikanth Kidambi,Men's Singles,34,National Badminton Championship,National
+3040,4,Loh Kean Yew,104,19,21,Loss,0,-2,False,Srikanth Kidambi,Men's Singles,34,National Badminton Championship,National
+3041,5,Aaron Chia,101,21,15,Win,1,6,True,Satwiksairaj Rankireddy,Men's Doubles,3,India Open,BWF Super 750
+3042,5,Fajar Alfian,101,19,21,Loss,0,-2,False,Satwiksairaj Rankireddy,Men's Doubles,3,India Open,BWF Super 750
+3043,5,Aaron Chia,101,21,18,Win,1,3,True,Satwiksairaj Rankireddy,Men's Doubles,3,India Open,BWF Super 750
+3044,5,Fajar Alfian,102,21,17,Win,1,4,True,Satwiksairaj Rankireddy,Men's Doubles,3,All England Open,BWF Super 1000
+3045,5,Mohammad Ahsan,102,18,21,Loss,0,-3,False,Satwiksairaj Rankireddy,Men's Doubles,3,All England Open,BWF Super 1000
+3046,5,Hendra Setiawan,102,21,19,Win,1,2,True,Satwiksairaj Rankireddy,Men's Doubles,3,All England Open,BWF Super 1000
+3047,5,Aaron Chia,103,19,21,Loss,0,-2,False,Satwiksairaj Rankireddy,Men's Doubles,3,Malaysia Open,BWF Super 1000
+3048,5,Fajar Alfian,103,21,18,Win,1,3,True,Satwiksairaj Rankireddy,Men's Doubles,3,Malaysia Open,BWF Super 1000
+3049,5,Mohammad Ahsan,104,21,17,Win,1,4,True,Satwiksairaj Rankireddy,Men's Doubles,3,National Badminton Championship,National
+3050,5,Hendra Setiawan,104,18,21,Loss,0,-3,False,Satwiksairaj Rankireddy,Men's Doubles,3,National Badminton Championship,National
+3051,6,Mohammad Ahsan,101,21,18,Win,1,3,True,Chirag Shetty,Men's Doubles,3,India Open,BWF Super 750
+3052,6,Hendra Setiawan,101,17,21,Loss,0,-4,False,Chirag Shetty,Men's Doubles,3,India Open,BWF Super 750
+3053,6,Aaron Chia,101,21,19,Win,1,2,True,Chirag Shetty,Men's Doubles,3,India Open,BWF Super 750
+3054,6,Fajar Alfian,102,18,21,Loss,0,-3,False,Chirag Shetty,Men's Doubles,3,All England Open,BWF Super 1000
+3055,6,Mohammad Ahsan,102,21,17,Win,1,4,True,Chirag Shetty,Men's Doubles,3,All England Open,BWF Super 1000
+3056,6,Hendra Setiawan,102,19,21,Loss,0,-2,False,Chirag Shetty,Men's Doubles,3,All England Open,BWF Super 1000
+3057,6,Aaron Chia,103,21,18,Win,1,3,True,Chirag Shetty,Men's Doubles,3,Malaysia Open,BWF Super 1000
+3058,6,Fajar Alfian,103,18,21,Loss,0,-3,False,Chirag Shetty,Men's Doubles,3,Malaysia Open,BWF Super 1000
+3059,6,Mohammad Ahsan,104,21,19,Win,1,2,True,Chirag Shetty,Men's Doubles,3,National Badminton Championship,National
+3060,6,Hendra Setiawan,104,17,21,Loss,0,-4,False,Chirag Shetty,Men's Doubles,3,National Badminton Championship,National
+3061,7,An Se Young,101,15,21,Loss,0,-6,False,Unnati Hooda,Women's Singles,39,India Open,BWF Super 750
+3062,7,Busanan Ongbamrungphan,101,21,17,Win,1,4,True,Unnati Hooda,Women's Singles,39,India Open,BWF Super 750
+3063,7,Chen Yu Fei,101,16,21,Loss,0,-5,False,Unnati Hooda,Women's Singles,39,India Open,BWF Super 750
+3064,7,He Bing Jiao,102,21,18,Win,1,3,True,Unnati Hooda,Women's Singles,39,All England Open,BWF Super 1000
+3065,7,Busanan Ongbamrungphan,102,19,21,Loss,0,-2,False,Unnati Hooda,Women's Singles,39,All England Open,BWF Super 1000
+3066,7,An Se Young,102,17,21,Loss,0,-4,False,Unnati Hooda,Women's Singles,39,All England Open,BWF Super 1000
+3067,7,Chen Yu Fei,103,21,19,Win,1,2,True,Unnati Hooda,Women's Singles,39,Malaysia Open,BWF Super 1000
+3068,7,He Bing Jiao,103,18,21,Loss,0,-3,False,Unnati Hooda,Women's Singles,39,Malaysia Open,BWF Super 1000
+3069,7,Busanan Ongbamrungphan,104,21,17,Win,1,4,True,Unnati Hooda,Women's Singles,39,National Badminton Championship,National
+3070,7,An Se Young,104,16,21,Loss,0,-5,False,Unnati Hooda,Women's Singles,39,National Badminton Championship,National
+3071,8,Ng Ka Long,101,21,19,Win,1,2,True,Ayush Shetty,Men's Singles,32,India Open,BWF Super 750
+3072,8,Loh Kean Yew,101,18,21,Loss,0,-3,False,Ayush Shetty,Men's Singles,32,India Open,BWF Super 750
+3073,8,Lee Zii Jia,101,17,21,Loss,0,-4,False,Ayush Shetty,Men's Singles,32,India Open,BWF Super 750
+3074,8,Kunlavut Vitidsarn,102,21,18,Win,1,3,True,Ayush Shetty,Men's Singles,32,All England Open,BWF Super 1000
+3075,8,Ng Ka Long,102,19,21,Loss,0,-2,False,Ayush Shetty,Men's Singles,32,All England Open,BWF Super 1000
+3076,8,Loh Kean Yew,102,21,17,Win,1,4,True,Ayush Shetty,Men's Singles,32,All England Open,BWF Super 1000
+3077,8,Lee Zii Jia,103,18,21,Loss,0,-3,False,Ayush Shetty,Men's Singles,32,Malaysia Open,BWF Super 1000
+3078,8,Kunlavut Vitidsarn,103,21,19,Win,1,2,True,Ayush Shetty,Men's Singles,32,Malaysia Open,BWF Super 1000
+3079,8,Ng Ka Long,104,21,16,Win,1,5,True,Ayush Shetty,Men's Singles,32,National Badminton Championship,National
+3080,8,Loh Kean Yew,104,18,21,Loss,0,-3,False,Ayush Shetty,Men's Singles,32,National Badminton Championship,National
